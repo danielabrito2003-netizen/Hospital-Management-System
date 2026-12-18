@@ -1,84 +1,107 @@
+
 # Hospital Management System
 
-Academic project developed as part of the **Object-Oriented Programming (OOP)** course of the Computer Systems Engineering degree.
+A C# application designed to manage hospital entities and operations through object-oriented programming and a layered software architecture.
 
-## 📌 About the Project
+## Project Overview
 
-Hospital Management System is a C# application designed to manage different entities and operations within a hospital environment.
+Developed as an individual academic project, Hospital Management System applies object-oriented programming principles to a healthcare management context.
 
-The project was developed to apply Object-Oriented Programming concepts and to organize the application into separate layers for business objects, data management, and business logic.
+The application separates domain entities, data management, business rules and user interaction into distinct layers, promoting modularity and maintainability.
 
-## ✨ Features
+## Features
 
-- Patient management
-- Doctor management
-- Nurse management
-- Staff and employee management
-- Consultation management
-- Medical examination management
-- Diagnosis management
-- Hospital information management
-- Hospital bed management
+- Patient management.
+- Doctor and nurse management.
+- Staff and employee management.
+- Consultation management.
+- Medical examination management.
+- Diagnosis management.
+- Hospital information management.
+- Hospital bed management.
 
-## 🛠 Technologies
+## Technology Stack
 
-- C#
-- .NET
-- Object-Oriented Programming (OOP)
-- Visual Studio
+| Category | Technologies |
+|---|---|
+| Programming Language | C# |
+| Framework | .NET |
+| Programming Paradigm | Object-Oriented Programming |
+| Development Environment | Visual Studio |
+| System Modelling | UML Class Diagram |
 
-## 🧩 OOP Concepts
+## Technical Skills Demonstrated
 
-The project applies several Object-Oriented Programming principles and concepts, including:
+### Software Engineering
 
-- Classes and objects
-- Encapsulation
-- Inheritance
-- Abstraction
-- Exception handling
-- Modular code organization
+- Classes and objects.
+- Encapsulation.
+- Inheritance.
+- Abstraction.
+- Exception handling.
+- Business logic implementation.
+- Layered architecture.
+- Modular code organisation.
+- Separation of responsibilities.
 
-## 🏗 Project Structure
+### System Modelling & Design
 
-The solution is organized into different projects and layers:
+- Domain entity modelling.
+- UML class diagrams.
+- Definition of relationships between system entities.
+- Business rules.
+- Organisation of hospital management operations.
 
-- `ObjetosNegocio` — Domain entities and business objects
-- `Dados` — Data management
-- `RegrasNegocio` — Business logic
-- `GereHospital` — Application entry point and interaction with the system
+## Software Architecture
 
-## 📄 Documentation
+The solution is organised into four separate projects:
 
-The complete academic project report, including the class diagram, system functionalities and detailed class descriptions, is available here:
+| Project | Responsibility |
+|---|---|
+| `ObjetosNegocio` | Domain entities and business objects |
+| `Dados` | Data management |
+| `RegrasNegocio` | Business logic and rules |
+| `GereHospital` | Application entry point and user interaction |
 
-[View the Hospital Management System Project Report](docs/Trab_Pratico_POO_LESI_Fase2_25591.pdf)
+This structure separates the application's main responsibilities and supports code organisation and maintainability.
 
-## 📂 Main Entities
+## Main Domain Entities
 
-The system includes classes representing:
+- Patient
+- Doctor
+- Nurse
+- Employee
+- Hospital
+- Consultation
+- Medical Examination
+- Diagnosis
+- Hospital Bed
 
-- Patients
-- Doctors
-- Nurses
-- Employees and staff
-- Hospitals
-- Consultations
-- Medical examinations
-- Diagnoses
-- Hospital beds
+## Project Documentation
 
-## 🎓 Academic Context
+[View the complete Hospital Management System Project Report (PDF)](https://github.com/danielabrito2003-netizen/Hospital-Management-System/blob/main/docs/Trab_Pratico_POO_LESI_Fase2_25591.pdf)
 
-Developed during the **2023/2024 academic year** as an individual project for the Object-Oriented Programming course.
+The report includes:
 
-The project provided practical experience in:
+- UML class diagram.
+- System functionalities.
+- Detailed class descriptions.
+- Application structure.
 
-- C# programming
-- Object-Oriented Programming
-- Software organization
-- Separation of responsibilities
-- Development of modular applications
+## Future Improvements
 
-## 👩‍💻 Author
+- Relational database integration.
+- REST API development.
+- Graphical or web-based user interface.
+- Automated testing.
+- User authentication and access control.
+
+## Academic Context
+
+Developed during the 2023/2024 academic year as an individual project for the Object-Oriented Programming course of the Computer Systems Engineering degree.
+
+## Author
 
 **Daniela Brito**
+
+[GitHub](https://github.com/danielabrito2003-netizen) | [LinkedIn](https://www.linkedin.com/in/daniela-brito-dev)
